@@ -1,0 +1,1 @@
+Production requirement: tenantId and userId must be derived from a verified access token by a global authentication/tenant guard. Never accept x-tenant-id or actorUserId from an untrusted client. Enable PostgreSQL RLS with transaction-local app.tenant_id for tenant-owned tables.
